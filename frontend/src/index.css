@@ -1,0 +1,8 @@
+body {
+  background-color: #0f1117;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+}
+.accent { color: #4f9cf9; }
+.card { background: #1a1d27; border-radius: 8px; padding: 16px; }
